@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore beautiful images</p>
+    </header>
+
+    <nav class="categories">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="city">City</button>
+        <button class="filter-btn" data-category="technology">Technology</button>
+        <button class="add-btn" id="addBtn"> + Add More Pictures </button>
+        <input type="file" id="imageInput" accept="image/*" multiple hidden>
+    </nav>
+
+    <main class="gallery">
+
+        <div class="gallery-item" data-category="nature">
+            <img src="images/pic 1.jpg" alt="Nature Image">
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="images/pic 2.jpg" alt="Nature Image">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+            <img src="images/pic 3.jpg" alt="City Image">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+            <img src="images/pic 4.jpg" alt="City Image">
+        </div>
+
+        <div class="gallery-item" data-category="technology">
+            <img src="images/pic 5.jpeg" alt="Technology Image">
+        </div>
+
+        <div class="gallery-item" data-category="technology">
+            <img src="images/pic 6.png" alt="Technology Image">
+        </div>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="prev-btn" id="prevBtn">&#10094;</button>
+
+        <img id="lightboxImage" src="" alt="Large Image">
+
+        <button class="next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+/* Category Buttons */
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+    padding: 0 20px;
+}
+
+.filter-btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #374151;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: #4b5563;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: #2563eb;
+}
+
+/* Gallery */
+
+.gallery {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.gallery-item {
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #1f2937;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/* Image Hover Effect */
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+    filter: brightness(0.75);
+}
+
+/* Lightbox */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: #000000e6;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.lightbox img {
+    max-width: 80%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Lightbox Buttons */
+
+.close-btn,
+.prev-btn,
+.next-btn {
+    position: absolute;
+    border: none;
+    background: #ffffff26;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.close-btn:hover,
+.prev-btn:hover,
+.next-btn:hover {
+    background: #ffffff4d;
+}
+
+.close-btn {
+    top: 25px;
+    right: 35px;
+    font-size: 35px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.prev-btn,
+.next-btn {
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.prev-btn {
+    left: 30px;
+}
+
+.next-btn {
+    right: 30px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding-top: 35px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    .gallery {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-item {
+        height: 220px;
+    }
+
+    .prev-btn {
+        left: 10px;
+    }
+
+    .next-btn {
+        right: 10px;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+    }
+}
+/* Add More Pictures Button */ 
+.add-btn {
+     border: none;
+      padding: 10px 20px;
+       border-radius: 25px;
+        background: #16a34a;
+         color: white;
+          cursor: pointer;
+          font-size: 15px;
+           transition: 0.3s ease; } 
+.add-btn:hover { 
+    background: #15803d;
+     transform: translateY(-2px);
+     }
